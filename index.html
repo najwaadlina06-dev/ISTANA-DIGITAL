@@ -127,20 +127,20 @@ button{font-family:inherit;cursor:pointer}
 </style></head><body>
 <div id="stage">
  <div class="scene" id="intro"><div class="cam"><div class="plx">
-  <img class="bg" data-a="bg1.webp" alt="Istana Negara" decoding="async">
+  <img class="bg" data-a="1.jpg" alt="Istana Negara" decoding="async">
   <div id="h1" class="glow">SEJARAH TINGKATAN 5 BAB 3</div>
   <div id="t1" class="glow"><span>3.3 YANG DI-PERTUAN AGONG DAN RAJA DALAM PERLEMBAGAAN PERSEKUTUAN</span></div>
   <button id="mula" class="gbtn">MULA</button>
   <button id="fsIntro" class="gbtn">⛶ FULLSCREEN</button>
  </div></div></div>
  <div class="scene" id="hall"><div class="cam"><div class="plx">
-  <img class="bg" data-a="bg2.webp" alt="Dewan Istana">
+  <img class="bg" data-a="2.jpg" alt="Dewan Istana">
   <div id="doors"></div>
   <div id="q" class="glow">Adakah kuasa pemerintahan Malaysia terletak pada seorang individu sahaja?</div>
   <button id="home" class="gbtn" style="left:28px;bottom:28px;padding:10px 22px;font-size:22px">⌂ RUMAH</button>
  </div></div></div>
  <div class="scene" id="gallery"><div class="cam"><div class="plx" id="gplx">
-  <img class="bg" data-a="bg3.webp" alt="Galeri Seni">
+  <img class="bg" data-a="3.jpg" alt="Galeri Seni">
   <div id="hss"></div><div id="light"></div>
  </div><div id="vig"></div>
   <button id="kuiz" class="gbtn" style="left:28px;bottom:96px;font-size:24px;padding:10px 24px">KUIZ</button>
@@ -151,25 +151,25 @@ button{font-family:inherit;cursor:pointer}
   <button id="back" class="gbtn" style="left:44px;bottom:40px;font-size:30px">KEMBALI</button>
  </div></div>
  <div class="scene" id="office"><div class="cam"><div class="plx" id="oplx">
-  <img class="bg" data-a="office.webp" alt="Meja Kerja Diraja">
+  <img class="bg" data-a="office.jpg" alt="Meja Kerja Diraja">
   <button id="bookHs" class="hs hint" aria-label="Buka buku" style="left:480px;top:792px;width:920px;height:214px"><i>📖</i></button>
  </div><div class="vig"></div>
   <button id="officeBack" class="gbtn" style="left:28px;top:28px;font-size:20px;padding:8px 18px">⌂ DEWAN</button>
  </div></div>
  <div class="scene" id="book"><div class="cam"><div class="plx" id="bplx">
-  <img class="bg" data-a="buku.webp" alt="Kedudukan Yang di-Pertuan Agong"></div>
+  <img class="bg" data-a="buku.jpg" alt="Kedudukan Yang di-Pertuan Agong"></div>
   <button id="toQuiz2" class="gbtn">SETERUSNYA</button>
   <button id="bookBack" class="gbtn" style="right:44px;bottom:40px;font-size:30px">KEMBALI</button>
  </div></div>
  <div class="scene" id="library"><div class="cam"><div class="plx" id="lplx">
-  <img class="bg" data-a="library.webp" alt="Perpustakaan">
+  <img class="bg" data-a="library.jpg" alt="Perpustakaan">
   <button id="shelfHs" class="hs hint" aria-label="Rak buku kiri" style="left:385px;top:8px;width:345px;height:595px"><i>📚</i></button>
  </div><div class="vig"></div>
   <button id="libBack" class="gbtn" style="left:28px;top:28px;font-size:20px;padding:8px 18px">🏛 DEWAN</button>
  </div></div>
  <div class="scene" id="rak"><div class="cam"><div class="plx">
-  <img class="bg" data-a="rak.webp" style="object-fit:cover;filter:blur(16px) brightness(.4)">
-  <div id="rwrap"><img data-a="rak.webp" alt="Rak buku kiri">
+  <img class="bg" data-a="rak.jpg" style="object-fit:cover;filter:blur(16px) brightness(.4)">
+  <div id="rwrap"><img data-a="rak.jpg" alt="Rak buku kiri">
    <div id="tvscr"><video id="tv" playsinline preload="none"></video></div>
    <button id="tvHs" class="hs hint" aria-label="Televisyen" style="left:228px;top:470px;width:460px;height:358px;border-radius:34px/42px"><i>▶</i></button>
    <button id="ybHs" class="hs hint" aria-label="Buku kuning" style="left:435px;top:143px;width:87px;height:204px"><i>★</i></button>
@@ -267,7 +267,7 @@ const IC={L:[372,693],C:[962,698],R:[1545,693]};
 const doorsEl=$('#doors');
 for(const k in D){const d=D[k],e=document.createElement('div');e.className='door';e.id='door'+k;
  Object.assign(e.style,{left:d.x+'px',top:d.y+'px',width:d.w+'px',height:d.h+'px'});
- const lf=(c,ox)=>`<div class="lf ${c}" style="background-image:url('${A('bg2.webp')}');background-position:${-(d.x+ox)}px ${-d.y}px"></div>`;
+ const lf=(c,ox)=>`<div class="lf ${c}" style="background-image:url('${A('2.jpg')}');background-position:${-(d.x+ox)}px ${-d.y}px"></div>`;
  e.innerHTML=`<div class="in"></div>${lf('l1',0)}${lf('l2',d.w/2)}<button class="hit" aria-label="Pintu ${k}"></button><div class="lock">🔒</div>`;
  e.querySelector('.l1').style.width=e.querySelector('.l2').style.width=d.w/2+'px';
  const lk=e.querySelector('.lock');lk.style.left=(IC[k][0]-d.x)+'px';lk.style.top=(IC[k][1]-d.y)+'px';
@@ -284,7 +284,7 @@ function doorClick(k){
 }
 $('#home').onclick=()=>{if(busy)return;sfx('click');run(async()=>{sfx('entrance');await go('intro',{dir:'out',o:{x:962,y:745},z:900,dur:1800})})};
 $('#mula').onclick=()=>{if(busy)return;sfx('click');track('mula');startMusic();run(async()=>{sfx('entrance');await go('hall',{o:{x:962,y:745},z:zFor(155)+20,dur:2300})});renderDoors()};
-/* ---------- gallery: 16 hotspots (frame i -> assets/i.webp) ---------- */
+/* ---------- gallery: 16 hotspots (frame i -> assets/i.png) ---------- */
 const F=[[148,95,330,262],[515,90,265,298],[820,96,181,178],[1038,88,288,322],[1360,96,140,180],[1538,93,235,310],
 [148,390,257,347],[434,567,206,171],[664,430,131,119],[830,298,168,194],[827,514,180,226],[1051,438,146,132],
 [1037,596,185,144],[1365,301,138,219],[1368,546,137,196],[1538,428,238,313]];
@@ -293,7 +293,7 @@ F.forEach((r,i)=>{const b=document.createElement('button');b.className='hs';b.se
  Object.assign(b.style,{left:r[0]+'px',top:r[1]+'px',width:r[2]+'px',height:r[3]+'px'});b.innerHTML='<i>'+(i+1)+'</i>';
  b.onclick=()=>openPortrait(i);$('#hss').appendChild(b)});
 async function openPortrait(i){if(busy||state.scene!=='gallery')return;sfx('select');
- run(async()=>{state.portrait=i;track('portrait',{i});const im=$('#pimg');im.src=A((i+1)+'.webp');try{await im.decode()}catch(e){}await go('portrait',{o:ctr(i),z:zFor(F[i][2]),dur:1500})})}
+ run(async()=>{state.portrait=i;track('portrait',{i});const im=$('#pimg');im.src=A((i+1)+'.png');try{await im.decode()}catch(e){}await go('portrait',{o:ctr(i),z:zFor(F[i][2]),dur:1500})})}
 $('#bookHs').onclick=()=>{if(busy||state.scene!=='office')return;sfx('book');run(async()=>{await go('book',{o:BK,z:zFor(920),dur:1900})})};
 $('#bookBack').onclick=()=>{if(busy||state.scene!=='book')return;sfx('click');run(async()=>{sfx('gallery');await go('office',{dir:'out',o:BK,z:zFor(920),dur:1300})})};
 $('#officeBack').onclick=()=>{if(busy||state.scene!=='office')return;sfx('click');run(async()=>{sfx('gallery');renderDoors();await go('hall',{dir:'out',dur:1500,z:500})})};
@@ -341,14 +341,14 @@ function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080),st=$('#stage')
 addEventListener('resize',fit);fit();
 /* ---------- Phase 3: library, left shelf, TV, page-flip books ---------- */
 const PW=636;
-const bkHTML=(id,hint)=>`<div class="scene" id="${id}"><div class="cam"><div class="plx"><img class="bg" data-a="rak.webp" style="object-fit:cover;filter:blur(18px) brightness(.28)"><div class="bk" id="${id}bk"></div></div>
+const bkHTML=(id,hint)=>`<div class="scene" id="${id}"><div class="cam"><div class="plx"><img class="bg" data-a="rak.jpg" style="object-fit:cover;filter:blur(18px) brightness(.28)"><div class="bk" id="${id}bk"></div></div>
 <button id="${id}Back" class="gbtn" style="left:44px;bottom:40px;font-size:30px">KEMBALI</button>
 <button id="${id}Prev" class="gbtn arr" style="left:36px" aria-label="Halaman sebelum">◀</button><button id="${id}Fwd" class="gbtn arr" style="right:36px" aria-label="Halaman seterusnya">▶</button>
 <div class="bkhint">${hint}</div></div></div>`;
 $('#quiz').insertAdjacentHTML('beforebegin',bkHTML('ybook','Seret atau klik halaman untuk menyelak · ◀ ▶')+bkHTML('rbook','Seret halaman atau tekan ◀ ▶ untuk menyelak'));
-['ybook','rbook'].forEach(id=>{const el=$('#'+id);S[id]={el,cam:el.querySelector('.cam'),plx:el.querySelector('.plx')};el.querySelector('img.bg').src=A('rak.webp')});
+['ybook','rbook'].forEach(id=>{const el=$('#'+id);S[id]={el,cam:el.querySelector('.cam'),plx:el.querySelector('.plx')};el.querySelector('img.bg').src=A('rak.jpg')});
 function mkBook(id,views,o){
- const root=$('#'+id+'bk');root.style.setProperty('--parch',`url("${A('parch.webp')}")`);
+ const root=$('#'+id+'bk');root.style.setProperty('--parch',`url("${A('parch.jpg')}")`);
  root.innerHTML='<div class="pg pL"></div><div class="pg pR"></div>'+['lR','lL'].map(c=>`<div class="leaf ${c}"><div class="f"></div><div class="f b"></div></div>`).join('');
  const pL=root.querySelector('.pL'),pR=root.querySelector('.pR'),lR=root.querySelector('.lR'),lL=root.querySelector('.lL'),N=views.length;
  let v=0,fl=null;
@@ -373,7 +373,7 @@ function mkBook(id,views,o){
  return{flip,reset:()=>{fl=null;render(0)},get v(){return v},get N(){return N}};
 }
 /* yellow book (supplied images) */
-const yBook=mkBook('ybook',[{R:'y_cover.webp'},{L:'y1l.webp',R:'y1r.webp'},{L:'y2l.webp',R:'y2r.webp'},{L:'y2l.webp',R:'y2r.webp'},{L:'y_back.webp'}],{click:true,onView(i){
+const yBook=mkBook('ybook',[{R:'y_cover.jpg'},{L:'y1l.jpg',R:'y1r.jpg'},{L:'y2l.jpg',R:'y2r.jpg'},{L:'y3l.jpg',R:'y3r.jpg'},{L:'y_back.jpg'}],{click:true,onView(i){
  if(i>=1)track('y_page',{i});const b=$('#ybookBack');const sh=i>=3||state.yellowDone;b.style.opacity=sh?1:0;b.style.pointerEvents=sh?'auto':'none';
  if(i===4&&!state.yellowDone){state.yellowDone=true;track('y_done');sfx('unlock');toast(state.tvOk?'Buku Kuning selesai — Buku Merah kini boleh dibuka.':'Buku Kuning selesai! Tonton video TV sekurang-kurangnya 5 saat untuk membuka Buku Merah.',4200);onRedCond()}}});
 /* red book (question on parchment pages) */
@@ -388,7 +388,7 @@ function answerRed(i,b){const fb=rR.querySelector('#rfb');sfx('quiz');fb.textCon
  if(i===0){state.redDone=true;save();track('red_ok');b.classList.add('r');fb.className='fb r';rR.querySelectorAll('.ro').forEach(x=>x.disabled=true);setTimeout(()=>sfx('correct'),150);onRedCond()}
  else{b.classList.add('w');fb.className='fb w';setTimeout(()=>sfx('wrong'),120);setTimeout(()=>b.classList.remove('w'),1200)}}
 function syncRed(){const fb=rR.querySelector('#rfb');rR.querySelectorAll('.ro').forEach(x=>{x.className='ro';x.disabled=false});fb.textContent='';fb.className='fb'}
-const rBook=mkBook('rbook',[{R:'r_cover.webp'},{L:{node:rL},R:{node:rR}},{L:'r_back.webp'}],{click:false,onView(){}});
+const rBook=mkBook('rbook',[{R:'r_cover.jpg'},{L:{node:rL},R:{node:rR}},{L:'r_back.jpg'}],{click:false,onView(){}});
 const B={y:yBook,r:rBook};
 /* shelf scene */
 function refreshRak(){const r=$('#rbHs'),open=redOpen(),all=state.yellowDone&&state.redDone&&state.tvOk;
@@ -416,7 +416,7 @@ $('#tvRe').onclick=()=>{tv.currentTime=0;state.tvPos=0;saveTv.l=0;save();tv.play
 function pull(k){const hs=$(k==='y'?'#ybHs':'#rbHs'),st=$('#stage').getBoundingClientRect(),sc=st.width/1920,r=hs.getBoundingClientRect();
  const cx=(r.left-st.left+r.width/2)/sc,cy=(r.top-st.top+r.height/2)/sc,w=r.width/sc,h=r.height/sc,cam=S.rak.cam;
  const g=document.createElement('div');g.style.cssText=`position:absolute;z-index:40;left:${cx-w/2}px;top:${cy-h/2}px;width:${w}px;height:${h}px;border-radius:3px;box-shadow:0 0 30px #000a;background:${k==='y'?'linear-gradient(90deg,#c9a800,#f4d70f,#c9a800)':'linear-gradient(90deg,#9c1020,#d4202f,#9c1020)'}`;
- const c=document.createElement('div');c.style.cssText=`position:absolute;z-index:41;left:${960-PW/2}px;top:90px;width:${PW}px;height:900px;background:center/100% 100% url("${A(k+'_cover.webp')}");box-shadow:0 20px 60px #000c;opacity:0`;
+ const c=document.createElement('div');c.style.cssText=`position:absolute;z-index:41;left:${960-PW/2}px;top:90px;width:${PW}px;height:900px;background:center/100% 100% url("${A(k+'_cover.jpg')}");box-shadow:0 20px 60px #000c;opacity:0`;
  cam.append(g,c);
  g.animate([{transform:'none',opacity:1},{transform:'translateY(-14px) scale(1.06)',opacity:1,offset:.35},{transform:'translateY(-14px) scale(1.06)',opacity:0}],{duration:900,easing:'ease-in-out',fill:'forwards'});
  const from=`translate(${cx-960}px,${cy-540}px) scale(${h/900}) perspective(900px) rotateY(84deg)`;
@@ -445,11 +445,11 @@ refreshRak();
 const RC=20000,CREDIT_RATE=.8;
 const SUBS=[['Kedaulatan negara terpelihara melalui sistem Raja Berperlembagaan dan demokrasi berparlimen.',0,7400],['Oleh itu, setiap warganegara hendaklah mengamalkan prinsip',7400,12000],['Kesetiaan kepada Raja dan Negara',12000,15200],['sebagai tanda taat setia kepada Yang di-Pertuan Agong.',15200,20000]];
 function recapPlan(){const H=state.history,has=e=>H.some(x=>x.e===e),pv=[...new Set(H.filter(x=>x.e==='portrait').map(x=>x.i))],P=[];
- P.push({img:'bg1.webp',lab:'ISTANA · PERMULAAN',det:'Anda menekan MULA',z:1.12,o:'50% 70%'});
- if(has('scene_hall'))P.push({img:'bg2.webp',lab:'HALL PALACE',det:'Tiga pintu penerokaan',z:1.14,o:'50% 60%'});
- if(has('scene_gallery'))P.push({img:'bg3.webp',lab:'PINTU PERTAMA · MUZIUM GALLERY',det:(pv.length?pv.length+' potret Yang di-Pertuan Agong diteroka':'Galeri diteroka')+(has('quizDone_ok')?' · Kuiz dijawab betul':''),z:1.1,o:'50% 50%',th:pv.slice(-4)});
- if(has('scene_office'))P.push({img:'office.webp',lab:'PINTU KEDUA · OFFICE',det:(has('scene_book')?'Buku dibaca':'Office diterokai')+(has('quiz2Done_ok')?' · Kuiz dijawab betul':''),z:1.14,o:'50% 85%'});
- if(has('scene_library'))P.push({img:'library.webp',lab:'PINTU KETIGA · LIBRARY',det:'Kerusi diraja dan rak buku',z:1.1,o:'50% 55%'});
+ P.push({img:'1.jpg',lab:'ISTANA · PERMULAAN',det:'Anda menekan MULA',z:1.12,o:'50% 70%'});
+ if(has('scene_hall'))P.push({img:'2.jpg',lab:'HALL PALACE',det:'Tiga pintu penerokaan',z:1.14,o:'50% 60%'});
+ if(has('scene_gallery'))P.push({img:'3.jpg',lab:'PINTU PERTAMA · MUZIUM GALLERY',det:(pv.length?pv.length+' potret Yang di-Pertuan Agong diteroka':'Galeri diteroka')+(has('quizDone_ok')?' · Kuiz dijawab betul':''),z:1.1,o:'50% 50%',th:pv.slice(-4)});
+ if(has('scene_office'))P.push({img:'office.jpg',lab:'PINTU KEDUA · OFFICE',det:(has('scene_book')?'Buku dibaca':'Office diterokai')+(has('quiz2Done_ok')?' · Kuiz dijawab betul':''),z:1.14,o:'50% 85%'});
+ if(has('scene_library'))P.push({img:'library.jpg',lab:'PINTU KETIGA · LIBRARY',det:'Kerusi diraja dan rak buku',z:1.1,o:'50% 55%'});
  if(has('scene_rak'))P.push({k:'rak',lab:'RAK BUKU KIRI',det:'Zoom-in ke arah rak buku',z:1.12,o:'50% 30%'});
  if(has('tv_play'))P.push({k:'tv',lab:'TELEVISYEN',det:'Video Pertabalan Yang di-Pertuan Agong',z:1.35,o:'700px 640px'});
  if(has('scene_ybook'))P.push({k:'yel',lab:'BUKU KUNING',det:has('y_done')?'Halaman diselak hingga cover belakang':'Buku dibuka',z:1.05,o:'50% 50%'});
@@ -459,14 +459,14 @@ function recapPlan(){const H=state.history,has=e=>H.some(x=>x.e===e),pv=[...new 
 function mkFrame(p){const f=document.createElement('div');f.className='rf';const kb=document.createElement('div');kb.className='kb';kb.style.transformOrigin=p.o;f.appendChild(kb);
  const im=(src,st)=>`<img src="${A(src)}" style="${st}">`,full='position:absolute;left:0;top:0;width:1920px;height:1080px;',blur=full+'object-fit:cover;filter:blur(16px) brightness(.4)';
  if(p.img)kb.innerHTML=im(p.img,full+'object-fit:contain');
- else if(p.k==='rak'||p.k==='tv')kb.innerHTML=im('rak.webp',blur)+`<div class="rfw">${im('rak.webp','position:absolute;left:0;top:0;width:1008px;height:1054px')}${p.k==='tv'?`<div style="position:absolute;left:228px;top:470px;width:460px;height:358px;border-radius:34px/42px;overflow:hidden;background:#000;box-shadow:0 0 40px 6px #9fd0ff55"><video muted loop playsinline preload="auto" src="${A('tv.mp4')}" style="width:100%;height:100%;object-fit:contain"></video></div>`:''}</div>`;
- else if(p.k==='yel'){kb.innerHTML=im('rak.webp',blur)+im('y1l.webp','position:absolute;left:324px;top:90px;width:636px;height:900px')+im('y1r.webp','position:absolute;left:960px;top:90px;width:636px;height:900px;transform-origin:left center');
+ else if(p.k==='rak'||p.k==='tv')kb.innerHTML=im('rak.jpg',blur)+`<div class="rfw">${im('rak.jpg','position:absolute;left:0;top:0;width:1008px;height:1054px')}${p.k==='tv'?`<div style="position:absolute;left:228px;top:470px;width:460px;height:358px;border-radius:34px/42px;overflow:hidden;background:#000;box-shadow:0 0 40px 6px #9fd0ff55"><video muted loop playsinline preload="auto" src="${A('tv.mp4')}" style="width:100%;height:100%;object-fit:contain"></video></div>`:''}</div>`;
+ else if(p.k==='yel'){kb.innerHTML=im('rak.jpg',blur)+im('y1l.jpg','position:absolute;left:324px;top:90px;width:636px;height:900px')+im('y1r.jpg','position:absolute;left:960px;top:90px;width:636px;height:900px;transform-origin:left center');
   const im2=kb.querySelectorAll('img'),L=im2[1],Rt=im2[2];
-  f._on=()=>[['y1',0],['y2',1100],['y2',2400]].forEach(([n,d])=>setTimeout(()=>{L.src=A(n+'l.webp');Rt.src=A(n+'r.webp');Rt.animate([{transform:'perspective(1800px) rotateY(-95deg)'},{transform:'perspective(1800px) rotateY(0deg)'}],{duration:800,easing:'ease-out'})},d))}
- else if(p.k==='red')kb.innerHTML=im('rak.webp',blur)+im('r_cover.webp','position:absolute;left:660px;top:90px;width:600px;height:900px;box-shadow:0 20px 60px #000')+(state.history.some(x=>x.e==='red_ok')?'<div class="glow" style="position:absolute;left:0;right:0;top:960px;font-size:40px">✓</div>':'');
- else kb.innerHTML=im('library.webp',full+'object-fit:cover;filter:blur(10px) brightness(.45)')+'<div class="glow" style="position:absolute;left:0;right:0;top:470px;font-size:72px">PERJALANAN SELESAI</div>';
+  f._on=()=>[['y1',0],['y2',1100],['y3',2400]].forEach(([n,d])=>setTimeout(()=>{L.src=A(n+'l.jpg');Rt.src=A(n+'r.jpg');Rt.animate([{transform:'perspective(1800px) rotateY(-95deg)'},{transform:'perspective(1800px) rotateY(0deg)'}],{duration:800,easing:'ease-out'})},d))}
+ else if(p.k==='red')kb.innerHTML=im('rak.jpg',blur)+im('r_cover.jpg','position:absolute;left:660px;top:90px;width:600px;height:900px;box-shadow:0 20px 60px #000')+(state.history.some(x=>x.e==='red_ok')?'<div class="glow" style="position:absolute;left:0;right:0;top:960px;font-size:40px">✓</div>':'');
+ else kb.innerHTML=im('library.jpg',full+'object-fit:cover;filter:blur(10px) brightness(.45)')+'<div class="glow" style="position:absolute;left:0;right:0;top:470px;font-size:72px">PERJALANAN SELESAI</div>';
  if(p.k==='tv')f._on=()=>{const v=f.querySelector('video');v.currentTime=0;v.play().catch(()=>{})};
- if(p.th&&p.th.length)f.insertAdjacentHTML('beforeend','<div class="rth">'+p.th.map((i,k)=>`<img src="${A((i+1)+'.webp')}" style="animation-delay:${.3+k*.45}s">`).join('')+'</div>');
+ if(p.th&&p.th.length)f.insertAdjacentHTML('beforeend','<div class="rth">'+p.th.map((i,k)=>`<img src="${A((i+1)+'.png')}" style="animation-delay:${.3+k*.45}s">`).join('')+'</div>');
  return f}
 function startRecap(){const P=recapPlan(),N=P.length,seg=RC/N,R=$('#rcStage');R.innerHTML='';const fr=P.map(p=>{const f=mkFrame(p);R.appendChild(f);return f});
  const cv=$('#cv');if(!cv.getAttribute('src')){cv.src=A('kredit.mp4');cv.load()}
@@ -519,12 +519,12 @@ function showErr(){let b=$('#err');if(!b){b=document.createElement('div');b.id='
  b.textContent='Imej tidak ditemui: '+missing.join(', ')+' — pastikan folder "assets" berada di sebelah index.html (ekstrak ZIP sepenuhnya dahulu).'}
 (async()=>{
  document.querySelectorAll('img[data-a]').forEach(im=>im.src=A(im.dataset.a));
- await Promise.all(['bg1.webp','bg2.webp','bg3.webp'].map(f=>load(A(f))));
+ await Promise.all(['1.jpg','2.jpg','3.jpg'].map(f=>load(A(f))));
  if(state.scene==='ybook'||state.scene==='rbook'||state.scene==='penting')state.scene='rak';
- if(state.scene==='portrait'&&state.portrait!=null){$('#pimg').src=A((state.portrait+1)+'.webp')}else if(state.scene==='portrait')state.scene='gallery';
+ if(state.scene==='portrait'&&state.portrait!=null){$('#pimg').src=A((state.portrait+1)+'.png')}else if(state.scene==='portrait')state.scene='gallery';
  renderDoors();S[state.scene].el.style.display='block';
  $('#load').style.opacity=0;setTimeout(()=>$('#load').remove(),900);
- for(const f of['office.webp','buku.webp','library.webp','rak.webp','y_cover.webp','y_back.webp','r_cover.webp','r_back.webp','parch.webp','y1l.webp','y1r.webp','y2l.webp','y2r.webp','y2l.webp','y2r.webp'])await load(A(f));
- for(let i=1;i<=16;i++){await load(A(i+'.webp'))} // lazy background preload of the 16 portraits
+ for(const f of['office.jpg','buku.jpg','library.jpg','rak.jpg','y_cover.jpg','y_back.jpg','r_cover.jpg','r_back.jpg','parch.jpg','y1l.jpg','y1r.jpg','y2l.jpg','y2r.jpg','y3l.jpg','y3r.jpg'])await load(A(f));
+ for(let i=1;i<=16;i++){await load(A(i+'.png'))} // lazy background preload of the 16 portraits
 })();
 </script></body></html>
